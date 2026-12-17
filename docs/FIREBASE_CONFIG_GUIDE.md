@@ -136,7 +136,7 @@ After creating your `.env` file:
 Here's what a complete `.env` file should look like (with fake values):
 
 ```env
-VITE_FIREBASE_API_KEY=AIzaSyAbCdEfGhIjKlMnOpQrStUvWxYz1234567
+VITE_FIREBASE_API_KEY=AIzaSyXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 VITE_FIREBASE_AUTH_DOMAIN=my-financial-app.firebaseapp.com
 VITE_FIREBASE_PROJECT_ID=my-financial-app
 VITE_FIREBASE_STORAGE_BUCKET=my-financial-app.appspot.com
