@@ -139,5 +139,5 @@ Once all items are checked:
 **Need Help?** Refer to:
 - [QUICK_START.md](./QUICK_START.md) for quick reference
 - [FIREBASE_SETUP.md](./FIREBASE_SETUP.md) for detailed instructions
-- [README.md](./README.md) for project overview
+- [README.md](../README.md) for project overview
 
